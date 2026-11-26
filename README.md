@@ -1,6 +1,6 @@
-# Commtel Log Simulator
+# Commtel Firewall Log Simulator
 
-Generates realistic firewall logs for detection engineering, use case development and SIEM demos.
+Commtel Firewall Log Simulator is a free Python tool that generates sample firewall syslog logs for Palo Alto, FortiGate, Sophos, Check Point and Cisco ASA. Use it to test SIEM use cases and detection rules in QRadar, Wazuh, FortiSIEM, LogRhythm or Splunk, and for SOC demos.
 
 - **Vendors:** Palo Alto (PAN-OS), Fortinet FortiGate, Sophos Firewall (SFOS), Check Point, Cisco ASA
 - **Scenarios:** port scan, host sweep, VPN brute force, password spray, deny flood, IOC traffic, normal baseline
