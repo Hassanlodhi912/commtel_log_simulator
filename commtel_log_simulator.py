@@ -3,6 +3,7 @@
 
 Use only against lab or test SIEMs. Never send simulated events to a production SIEM.
 Python 3.8+, standard library only.
+Author: Hassan Kaleem, Detection Engineer at Commtel. MIT License.
 """
 import argparse
 import ipaddress
